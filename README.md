@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:7c3aed,100:06b6d4&height=200&section=header&text=Jo%C3%A3o%20Victor%20Chaves&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Full-stack&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="João Victor Chaves" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:7c3aed,100:06b6d4&height=200&section=header&text=Jo%C3%A3o%20Victor%20Chaves&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Thinkor%20Lab&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="João Victor Chaves" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=620&lines=Ruby+on+Rails+%C2%B7+React+%C2%B7+TypeScript;APIs%2C+ERPs+e+plataformas+SaaS+em+produ%C3%A7%C3%A3o;Python+%2F+FastAPI+%2B+IA+aplicada;Do+back-end+ao+app+mobile+com+Flutter" alt="Typing SVG" />
@@ -19,12 +19,13 @@
 
 ### 👨‍💻 Sobre mim
 
-Engenheiro de software full-stack, construindo sistemas que rodam em produção todos os dias: ERPs, plataformas SaaS, e-commerce e APIs integradas a IA. Meu dia a dia vai do modelo de dados e da API ao front-end, ao app mobile e ao deploy.
+Engenheiro de software full-stack na **[Thinkor Lab](https://github.com/thinkor-lab)**, construindo sistemas que rodam em produção todos os dias: ERPs, plataformas SaaS, e-commerce e APIs integradas a IA. Meu dia a dia vai do modelo de dados e da API ao front-end, ao app mobile e ao deploy.
 
 ```ruby
 class JoaoVictor
   def initialize
     @cargo       = "Software Engineer"
+    @empresa     = "Thinkor Lab"
     @base        = "Jaguaribe-CE, Brasil"
     @dia_a_dia   = %w[Ruby Rails React TypeScript PostgreSQL]
     @explorando  = %w[Python FastAPI Flutter IA_aplicada]
